@@ -687,6 +687,17 @@ body {
   transform: translateX(-50%);
 }
 
+.installation__source-art img,
+.installation__mobile-spider-images img {
+  transform-origin: 50% 0;
+  animation: installationSpiderSwing 3.2s ease-in-out infinite;
+}
+
+.installation__source-art img:nth-of-type(1),
+.installation__mobile-spider-images img:nth-child(1) {
+  animation-delay: -1.6s;
+}
+
 .installation__web {
   position: absolute;
   inset: 0;
@@ -925,7 +936,19 @@ body {
       drop-shadow(-1px 0 0 #fff)
       drop-shadow(0 1px 0 #fff)
       drop-shadow(0 -1px 0 #fff);
+    transform-origin: 50% 0;
+    animation-name: installationMobileSpiderSwing;
   }
+}
+
+@keyframes installationSpiderSwing {
+  0%, 100% { transform: translateX(-50%) rotate(-2deg); }
+  50% { transform: translateX(calc(-50% + 7px)) rotate(2deg); }
+}
+
+@keyframes installationMobileSpiderSwing {
+  0%, 100% { transform: translateX(0) rotate(-2deg); }
+  50% { transform: translateX(7px) rotate(2deg); }
 }
 
 @keyframes installationPosterReveal {
@@ -1865,6 +1888,11 @@ body {
     filter: none !important;
     clip-path: none !important;
     transform: none !important;
+  }
+
+  .installation__source-art img,
+  .installation__mobile-spider-images img {
+    animation: none !important;
   }
 
   .description__mascot-shark {
