@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy | MovieFlix</title>
+    <meta
+      name="description"
+      content="Learn how MovieFlix stores app data locally and when information may be sent to TMDB, OMDb, and other services."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#02030a" />
+    <link rel="canonical" href="https://shalenmathew.github.io/movieflix/privacy.html" />
+    <link rel="icon" type="image/png" href="asset/logo-icon-rounded.png?v=4" sizes="180x180" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .privacy-page {
+        min-height: 100vh;
+        padding: clamp(1rem, 4vw, 3rem);
+        background:
+          radial-gradient(ellipse 70% 38% at 50% 0%, rgba(22, 69, 255, 0.2), transparent 75%),
+          var(--black);
+      }
+
+      .privacy-page__top {
+        width: min(100%, 52rem);
+        margin: 0 auto 3rem;
+      }
+
+      .privacy-page__back {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        color: #b6c5ff;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .privacy-page__back:hover,
+      .privacy-page__back:focus-visible {
+        color: #fff;
+        text-decoration: underline;
+        text-underline-offset: 0.25em;
+      }
+
+      .privacy-policy {
+        width: min(100%, 52rem);
+        margin: 0 auto;
+        padding: clamp(1.5rem, 5vw, 3.5rem);
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        border-radius: 1.5rem;
+        background: linear-gradient(145deg, rgba(18, 24, 44, 0.94), rgba(7, 9, 17, 0.96));
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+      }
+
+      .privacy-policy__eyebrow {
+        margin: 0 0 0.8rem;
+        color: #91a9ff;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .privacy-policy h1 {
+        margin: 0;
+        font-size: clamp(2.2rem, 7vw, 4rem);
+        font-weight: 800;
+        letter-spacing: -0.06em;
+        line-height: 1.05;
+      }
+
+      .privacy-policy__updated {
+        margin: 1rem 0 2.5rem;
+        color: #aeb4c5;
+        font-size: 0.95rem;
+      }
+
+      .privacy-policy section + section {
+        margin-top: 2rem;
+      }
+
+      .privacy-policy h2 {
+        margin: 0 0 0.65rem;
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+      }
+
+      .privacy-policy p {
+        margin: 0;
+        color: #d0d3dd;
+        font-size: 1rem;
+        line-height: 1.75;
+      }
+
+      .privacy-policy a {
+        color: #9fb2ff;
+        text-underline-offset: 0.2em;
+      }
+
+      .privacy-policy a:hover,
+      .privacy-policy a:focus-visible {
+        color: #fff;
+      }
+
+      @media (max-width: 600px) {
+        .privacy-page__top {
+          margin-bottom: 2rem;
+        }
+
+        .privacy-policy {
+          border-radius: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="privacy-page">
+      <div class="privacy-page__top">
+        <a class="privacy-page__back" href="index.html"><span aria-hidden="true">&#8592;</span> Back to MovieFlix</a>
+      </div>
+
+      <article class="privacy-policy" aria-labelledby="privacy-title">
+        <p class="privacy-policy__eyebrow">MovieFlix</p>
+        <h1 id="privacy-title">Privacy Policy</h1>
+        <p class="privacy-policy__updated">Last updated: 17/12/26</p>
+
+        <section>
+          <p>MovieFlix is an open-source app maintained by an independent developer. This policy explains what information the app handles and when it may be sent to other services.</p>
+        </section>
+
+        <section>
+          <h2>Information stored on your device</h2>
+          <p>MovieFlix stores app data locally, including your watchlist, favorites, tracking progress, schedules, custom lists, notes, gallery references, preferences, and cached movie information. The app uses this information to provide its features. It does not require you to create an account.</p>
+          <p style="margin-top: 0.85rem">You can export app data using the backup feature. The export is saved to a location you choose using Android’s file picker. MovieFlix does not receive the exported file unless you choose to share it with a service or person.</p>
+        </section>
+
+        <section>
+          <h2>Information sent to other services</h2>
+          <p>MovieFlix connects to The Movie Database (TMDB) to retrieve movie, TV, and related media information. If you add an OMDb API key, MovieFlix also sends requests to OMDb for ratings information. These services receive the information needed to handle each request, such as the requested title or media identifier, your selected language, and standard connection data like your IP address. Their own privacy policies govern how they handle that information.</p>
+          <p style="margin-top: 0.85rem">MovieFlix does not include advertising or analytics SDKs in the source reviewed for this policy.</p>
+        </section>
+
+        <section>
+          <h2>Donations and purchases</h2>
+          <p>Donation links open Buy Me a Coffee or Ko-fi outside MovieFlix. If you choose to donate, those services process the transaction under their own privacy policies. MovieFlix does not receive your payment details through these links.</p>
+          <p style="margin-top: 0.85rem">Google Play will process Premium purchases. MovieFlix will use the purchase result to unlock Premium features; payment details are handled by Google Play.</p>
+        </section>
+
+        <section>
+          <h2>Data sharing and retention</h2>
+          <p>MovieFlix does not operate an account system or its own server for storing your personal app data. Your locally stored app data remains on your device unless you export or share it. Data sent to TMDB, OMDb, or donation services is handled under those services’ policies.</p>
+          <p style="margin-top: 0.85rem">Uninstalling MovieFlix removes its locally stored app data, subject to Android system behavior and any backups you have created.</p>
+        </section>
+
+        <section>
+          <h2>Children’s privacy</h2>
+          <p>MovieFlix is not designed to collect personal information from children. It does not ask users to provide an account or personal details.</p>
+        </section>
+
+        <section>
+          <h2>Changes and contact</h2>
+          <p>This policy may be updated when MovieFlix’s features or data practices change. The latest version will be available at this webpage.</p>
+          <p style="margin-top: 0.85rem">For privacy questions, contact: <a href="mailto:shalenmj@gmail.com">shalenmj@gmail.com</a></p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

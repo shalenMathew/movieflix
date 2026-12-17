@@ -1785,6 +1785,27 @@ body {
   }
 }
 
+.site-footer {
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem 1rem 2rem;
+  background: var(--black);
+}
+
+.site-footer__privacy {
+  color: rgba(255, 255, 255, 0.52);
+  font-size: 0.78rem;
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+  transition: color 180ms ease;
+}
+
+.site-footer__privacy:hover,
+.site-footer__privacy:focus-visible {
+  color: #b6c5ff;
+  text-decoration: underline;
+}
+
 @keyframes mascotSharkBite {
   0%, 8%, 87%, 100% { transform: translate(-105%, -50%) rotate(-2deg); }
   34% { transform: translate(-7%, -50%) rotate(0); }
